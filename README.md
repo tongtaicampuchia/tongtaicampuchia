@@ -1,6 +1,4 @@
 ## Hi there 👋
-print(
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on scambodia
 - 🌱 I’m currently learning how to sleep 8 hours in 1 hour
