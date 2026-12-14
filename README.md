@@ -7,6 +7,6 @@
 - 💬 Ask me about how to do nothing
 - 📫 How to reach me: 01234546789 ( tự xếp )
 - 😄 Pronouns: ăuikjrhfuiăhfoiưahjfriơahjfỏiăopfrjăoprfhưaoihrfoiăhjrfopằpơiạkgắkjhrtghélukrtghiluaeghtliukezwshtglkúeăhtgklụ
-- ⚡ Fun fact: sorry girl im sigma
--->
+- ⚡ Fun fact: love hang out but no money
+--> so HOW MANY LEGS WHAT ANIMAL HAVE?
 
